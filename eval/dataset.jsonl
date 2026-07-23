@@ -1,0 +1,36 @@
+{"id": 1, "text": "Summarize our Q3 utilization trends by region for the leadership deck.", "labels": []}
+{"id": 2, "text": "Member SSN is 123-45-6789, please verify eligibility for the claim.", "labels": ["SSN"]}
+{"id": 3, "text": "Patient record MRN: 84921735 was updated after the visit.", "labels": ["MRN"]}
+{"id": 4, "text": "Reach the member at jane.doe@example.com to confirm the appointment.", "labels": ["EMAIL"]}
+{"id": 5, "text": "Call the pharmacy back at (415) 555-0134 before noon.", "labels": ["PHONE"]}
+{"id": 6, "text": "Dr. Alvarez reviewed the discharge summary yesterday evening.", "labels": ["NAME"]}
+{"id": 7, "text": "DOB: 04/12/1986, member requests a new ID card.", "labels": ["DOB"]}
+{"id": 8, "text": "Ship the replacement card to 4821 Maple Street, apartment 2B.", "labels": ["ADDRESS"]}
+{"id": 9, "text": "Draft an email announcing the new prior authorization workflow.", "labels": []}
+{"id": 10, "text": "The patient named Ravi Kumar reported dizziness after the second dose.", "labels": ["NAME"]}
+{"id": 11, "text": "Compare Databricks and Snowflake costs for the analytics workload.", "labels": []}
+{"id": 12, "text": "Mrs. Thompson called about her explanation of benefits letter.", "labels": ["NAME"]}
+{"id": 13, "text": "SSN 987-65-4321 and MRN: 5566778899 belong to the same member file.", "labels": ["SSN", "MRN"]}
+{"id": 14, "text": "Appointment scheduled for 03/14/2026 at 2pm in the Oakland clinic.", "labels": []}
+{"id": 15, "text": "Order 1234-56-789 shipped yesterday from the Fremont warehouse.", "labels": []}
+{"id": 16, "text": "Contact support at help@insureco.com or (800) 555-0199 for password resets.", "labels": ["EMAIL", "PHONE"]}
+{"id": 17, "text": "Write a summary of HIPAA minimum necessary standard for the training deck.", "labels": []}
+{"id": 18, "text": "Ms. Okafor, date of birth 11/03/1972, requested her records be mailed.", "labels": ["NAME", "DOB"]}
+{"id": 19, "text": "The claims backlog dropped 18 percent after the pipeline fix.", "labels": []}
+{"id": 20, "text": "Send the appeal outcome to 77 Harbor Blvd and copy the case worker.", "labels": ["ADDRESS"]}
+{"id": 21, "text": "Explain the difference between RAG and fine-tuning for the architecture forum.", "labels": []}
+{"id": 22, "text": "Member reachable at 510.555.0177 after 5pm on weekdays.", "labels": ["PHONE"]}
+{"id": 23, "text": "Dr. Chen and Dr. Patel disagree on the imaging recommendation.", "labels": ["NAME"]}
+{"id": 24, "text": "Attach the lab results to MRN 20344551 before the review meeting.", "labels": ["MRN"]}
+{"id": 25, "text": "List the top five vendors we evaluated for AI observability.", "labels": []}
+{"id": 26, "text": "His SSN, 321-54-9876, was entered incorrectly on the enrollment form.", "labels": ["SSN"]}
+{"id": 27, "text": "Forward the invoice to accounts.payable@vendorco.net by Friday.", "labels": ["EMAIL"]}
+{"id": 28, "text": "The member lives at 902 Sunset Drive and prefers mail contact.", "labels": ["ADDRESS"]}
+{"id": 29, "text": "Generate test data for the eligibility service in the lower environment.", "labels": []}
+{"id": 30, "text": "Patient Maria Gonzalez has a follow-up on 08/02/2026 with cardiology.", "labels": ["NAME"]}
+{"id": 31, "text": "Update the roadmap slide with the Q4 platform milestones.", "labels": []}
+{"id": 32, "text": "DOB 07/09/1990 does not match the date on the application.", "labels": ["DOB"]}
+{"id": 33, "text": "Verify the fax went to (925) 555-0142 and log the confirmation.", "labels": ["PHONE"]}
+{"id": 34, "text": "Rosa Delgado emailed about her deductible from rdelgado88@mailbox.org.", "labels": ["NAME", "EMAIL"]}
+{"id": 35, "text": "The build pipeline failed on step 3 with a dependency error.", "labels": []}
+{"id": 36, "text": "Mr. Whitfield at 15 Crescent Ln, SSN 456-78-9012, filed a grievance today.", "labels": ["NAME", "ADDRESS", "SSN"]}

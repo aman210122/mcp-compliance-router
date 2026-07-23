@@ -1,0 +1,24 @@
+# Routing policy: maps data classification to a model tier and an action.
+# This mirrors the enterprise AI gateway pattern: screen, classify, redact,
+# route, audit. Edit tiers and models to match your environment.
+tiers:
+  standard:
+    description: General-purpose commercial LLM endpoints
+    models: ["claude-sonnet-4-6", "gpt-4o-mini"]
+  restricted:
+    description: Private, compliance-approved endpoints only
+    models: ["azure-private-llm"]
+
+rules:
+  restricted:            # any HIGH severity finding (SSN, MRN)
+    action: redact_then_route
+    tier: restricted
+    audit: true
+  sensitive:             # MEDIUM or LOW findings (name, DOB, address, email, phone)
+    action: redact_then_route
+    tier: standard
+    audit: true
+  clean:                 # no findings
+    action: route
+    tier: standard
+    audit: false
